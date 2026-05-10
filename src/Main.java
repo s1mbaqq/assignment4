@@ -2,7 +2,6 @@ import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
-        // --- ДАННЫЕ ДЛЯ DFS/BFS ---
         Map<String, List<String>> adj = new LinkedHashMap<>();
         adj.put("A", Arrays.asList("C", "B", "D"));
         adj.put("B", Arrays.asList("A", "C", "E", "G"));
@@ -16,7 +15,6 @@ public class Main {
         System.out.println("BFS traversal order: " + getBFS(adj, "A"));
         System.out.println();
 
-        // --- ДАННЫЕ ДЛЯ DIJKSTRA ---
         String[] cities = {"Edinburgh", "Stirling", "Perth", "Glasgow", "Dundee"};
         int INF = 1000000;
         int[][] matrix = {
